@@ -10,6 +10,16 @@ platforms:
      mkTemplate: "/ncrc/home2/fms/local/opt/fre-commands/bronx-20/site/ncrc5/{{ fre_properties.INTEL }}.mk"
      modelRoot: ${HOME}/fremake_2025/c5_test
    
+   - name: ncrc5.intel25
+     compiler: intel
+     envSetup: ["source $MODULESHOME/init/sh",
+                "module load intel/2025.2",
+                "module load cray-hdf5/1.12.2.11",
+                "module load cray-netcdf/4.9.0.9",
+                "module load cray-libsci/24.11.0"]
+     mkTemplate: "/ncrc/home1/oar.gfdl.am5/am5/mkmf_templates/intel-oneapi.mk"
+     modelRoot: ${HOME}/fremake_2025/c5_test
+
    - name: ncrc6.intel23
      compiler: intel
      envSetup: ["module use -a /ncrc/home2/fms/local/modulefiles",
@@ -19,6 +29,16 @@ platforms:
                 "module load cray-netcdf",
                 "module load cray-libsci/24.07.0"]
      mkTemplate: "/ncrc/home2/fms/local/opt/fre-commands/bronx-23/site/ncrc6/{{ fre_properties.INTEL }}.mk"
+     modelRoot: ${HOME}/fremake_2025/c6_test
+
+   - name: ncrc6.intel25
+     compiler: intel
+     envSetup: ["source $MODULESHOME/init/sh",
+                "module load intel/2025.2",
+                "module load cray-hdf5/1.12.2.11",
+                "module load cray-netcdf/4.9.0.9",
+                "module load cray-libsci/24.11.0"]
+     mkTemplate: "/ncrc/home1/oar.gfdl.am5/am5/mkmf_templates/intel-oneapi.mk"
      modelRoot: ${HOME}/fremake_2025/c6_test
 
    - name: ncrc7.intel25
