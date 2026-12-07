@@ -1,6 +1,6 @@
 # fre-examples
 
-This repository holds public facing example yaml configurations. These yamls can include configurations for compilation, post-processing, and analysis.
+This repository holds public facing example yaml configurations. The tagged state of this repository is linked with the fre-cli tag, i.e. the state of the YAMLs here will work with the associated tagged fre-cli subtools. The yamls can include configurations for compilation, post-processing, and analysis.
 
 Yaml devlopment should always include a model yaml. One model yaml can be used for all processes.
 
@@ -10,9 +10,10 @@ For compilation, required yamls include:
 - `compile.yaml`
 - `platforms.yaml`
 
-For post-processing, required yamls include: 
+For post-processing, yamls include: 
 
 - `[model].yaml`
+- `settings.yaml` (optional)
 - `[experiment name].yaml` for each post-processing experiment
 
 For analysis, required yamls include:
@@ -39,7 +40,7 @@ For analysis, required yamls include:
 
 3) To create the platforms.yaml, follow this guide: [Platforms YAML dev](https://noaa-gfdl.github.io/fre-cli/usage.html#platforms-yaml)
 
-4) To create the post-processing yaml, follow this guide: [PP YAML dev](https://noaa-gfdl.github.io/fre-cli/usage.html#postprocess-components)
+4) To create the post-processing and settings yamls, follow this guide: [PP YAML dev](https://noaa-gfdl.github.io/fre-cli/usage.html#postprocess-components)
 
 5) For yaml format recommendations, tips, and tricks: [Helpful Information](https://noaa-gfdl.github.io/fre-cli/usage.html#yaml-formatting)
  
