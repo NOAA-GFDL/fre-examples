@@ -9,7 +9,8 @@ platforms:
                 "module unload cray-libsci/25.03.0"]
      mkTemplate: "/ncrc/home2/fms/local/opt/fre-commands/bronx-20/site/ncrc5/{{ fre_properties.INTEL }}.mk"
      modelRoot: ${HOME}/fremake_2025/c5_test
-   
+  
+   # Can also reference mkTemplate by name 
    - name: ncrc5.intel25
      compiler: intel
      envSetup: ["source $MODULESHOME/init/sh",
@@ -17,7 +18,7 @@ platforms:
                 "module load cray-hdf5/1.12.2.11",
                 "module load cray-netcdf/4.9.0.9",
                 "module load cray-libsci/24.11.0"]
-     mkTemplate: "/ncrc/home1/oar.gfdl.am5/am5/mkmf_templates/intel-oneapi.mk"
+     mkTemplate: "linux-intel-oneapi.mk"
      modelRoot: ${HOME}/fremake_2025/c5_test
 
    - name: ncrc6.intel23
@@ -38,7 +39,7 @@ platforms:
                 "module load cray-hdf5/1.12.2.11",
                 "module load cray-netcdf/4.9.0.9",
                 "module load cray-libsci/24.11.0"]
-     mkTemplate: "/ncrc/home1/oar.gfdl.am5/am5/mkmf_templates/intel-oneapi.mk"
+     mkTemplate: "linux-intel-oneapi.mk"
      modelRoot: ${HOME}/fremake_2025/c6_test
 
    - name: ncrc7.intel25
