@@ -45,8 +45,6 @@ platforms:
    - name: ncrc7.intel25
      compiler: intel
      envSetup: ["source $MODULESHOME/init/sh",
-                "source /sw/gaea-c7/init/load_cpe.sh",
-                "source /sw/gaea-c7/lmod-cpe/etc/profile",
                 "module load {{ fre_properties.INTEL }}/2025.2",
                 "module load cray-hdf5/1.14.3.7",
                 "module load cray-netcdf/4.9.2.1",
@@ -54,7 +52,7 @@ platforms:
                 "module use -a /ncrc/home2/fms/local/modulefiles",
                 "module load fre/2026.01"]
      mkTemplate: "/ncrc/home2/fms/local/opt/fre-commands/bronx-23/site/ncrc7/{{ fre_properties.INTEL }}.mk"
-     modelRoot: "/gpfs/f7/{{ fre_properties.GFDL_GROUP }}/scratch/${USER}/{{ fre_properties.FRE_STEM }}"
+     modelRoot: ${HOME}/fremake_canopy/c7_test
 
    ## CONTAINER PLATFORMS ##
    # Shareable: does not include the intel libary in final image
