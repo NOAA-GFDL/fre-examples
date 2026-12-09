@@ -1,7 +1,7 @@
 compile:
      experiment: shield
-     container_addlibs: "{{ fre_properties.containerLIBS }}"
-     baremetal_linkerflags: "{{ fre_properties.baremetalLIBS }}"
+     container_addlibs: !list "{{ fre_properties.containerLIBS }}"
+     baremetal_linkerflags: !list "{{ fre_properties.baremetalLIBS }}"
      src:
           - component: "FMS"
             repo: "https://github.com/NOAA-GFDL/FMS.git"
