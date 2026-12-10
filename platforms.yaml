@@ -46,12 +46,13 @@ platforms:
    - name: ncrc7.intel25
      compiler: intel
      envSetup: ["source $MODULESHOME/init/sh",
-                "module load oneapi/2025.3.1",
-                "module load cray-hdf5/1.14.3.7",
-                "module load cray-netcdf/4.9.2.1",
-                "module unload cray-libsci",
+                "module load oneapi/2025.2",
+                "module load cray-mpich/9.2.0",
+                "module load hdf5/1.14.6",
+                "module load netcdf-c/4.10.0",
+                "module load netcdf-fortran/4.6.2",
                 "module load libyaml/0.2.5"]
-     mkTemplate: "/ncrc/home2/fms/local/opt/fre-commands/bronx-23/site/ncrc7/{{ fre_properties.INTEL }}.mk"
+     mkTemplate: "/ncrc/home2/fms/local/opt/fre-commands/bronx-23/site/ncrc7/intel-oneapi.mk"
      modelRoot: ${HOME}/fremake_2026/c7
 
    ## CONTAINER PLATFORMS ##
