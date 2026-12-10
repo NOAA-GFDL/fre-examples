@@ -5,7 +5,7 @@ platforms:
                 "source $MODULESHOME/init/sh",
                 "module load {{ fre_properties.INTEL }}/2023.2.0",
                 "module load cray-hdf5/1.12.2.11",
-                "module load cray-netcdf/4.9.0.11",
+                "module load cray-netcdf/4.9.0.11"]
                 "module unload cray-libsci/25.03.0"]
      mkTemplate: "/ncrc/home2/fms/local/opt/fre-commands/bronx-20/site/ncrc5/{{ fre_properties.INTEL }}.mk"
      modelRoot: ${HOME}/fremake_2026/c5
@@ -40,7 +40,6 @@ platforms:
                 "module load intel/2025.2",
                 "module load cray-hdf5/1.12.2.11",
                 "module load cray-netcdf/4.9.0.9",
-                "module load cray-libsci/24.11.0",
                 "module load libyaml/0.2.5"]
      mkTemplate: "linux-intel-oneapi.mk"
      modelRoot: ${HOME}/fremake_2026/c6
