@@ -8,7 +8,7 @@ platforms:
                 "module load cray-netcdf/4.9.0.11",
                 "module unload cray-libsci/25.03.0"]
      mkTemplate: "/ncrc/home2/fms/local/opt/fre-commands/bronx-20/site/ncrc5/{{ fre_properties.INTEL }}.mk"
-     modelRoot: ${HOME}/fremake_2025/c5_test
+     modelRoot: ${HOME}/fremake_2026/c5
   
    # Can also reference mkTemplate by name 
    - name: ncrc5.intel25
@@ -19,7 +19,7 @@ platforms:
                 "module load cray-netcdf/4.9.0.9",
                 "module load cray-libsci/24.11.0"]
      mkTemplate: "linux-intel-oneapi.mk"
-     modelRoot: ${HOME}/fremake_2025/c5_test
+     modelRoot: ${HOME}/fremake_2026/c5
 
    - name: ncrc6.intel23
      compiler: intel
@@ -30,7 +30,7 @@ platforms:
                 "module load cray-netcdf",
                 "module load cray-libsci/24.07.0"]
      mkTemplate: "/ncrc/home2/fms/local/opt/fre-commands/bronx-23/site/ncrc6/{{ fre_properties.INTEL }}.mk"
-     modelRoot: ${HOME}/fremake_2025/c6_test
+     modelRoot: ${HOME}/fremake_2026/c6
 
    - name: ncrc6.intel25
      compiler: intel
@@ -40,7 +40,7 @@ platforms:
                 "module load cray-netcdf/4.9.0.9",
                 "module load cray-libsci/24.11.0"]
      mkTemplate: "linux-intel-oneapi.mk"
-     modelRoot: ${HOME}/fremake_2025/c6_test
+     modelRoot: ${HOME}/fremake_2026/c6
 
    - name: ncrc7.intel25
      compiler: intel
@@ -54,7 +54,7 @@ platforms:
                 "module use -a /ncrc/home2/fms/local/modulefiles",
                 "module load fre/2026.01"]
      mkTemplate: "/ncrc/home2/fms/local/opt/fre-commands/bronx-23/site/ncrc7/{{ fre_properties.INTEL }}.mk"
-     modelRoot: "/gpfs/f7/{{ fre_properties.GFDL_GROUP }}/scratch/${USER}/{{ fre_properties.FRE_STEM }}"
+     modelRoot: ${HOME}/fremake_2026/c7
 
    ## CONTAINER PLATFORMS ##
    # Shareable: does not include the intel libary in final image
