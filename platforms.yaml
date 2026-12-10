@@ -5,11 +5,23 @@ platforms:
                 "source $MODULESHOME/init/sh",
                 "module load {{ fre_properties.INTEL }}/2023.2.0",
                 "module load cray-hdf5/1.12.2.11",
-                "module load cray-netcdf/4.9.0.11",
+                "module load cray-netcdf/4.9.0.11"]
                 "module unload cray-libsci/25.03.0"]
      mkTemplate: "/ncrc/home2/fms/local/opt/fre-commands/bronx-20/site/ncrc5/{{ fre_properties.INTEL }}.mk"
-     modelRoot: ${HOME}/fremake_2025/c5_test
-   
+     modelRoot: ${HOME}/fremake_2026/c5
+  
+   # Can also reference mkTemplate by name 
+   - name: ncrc5.intel25
+     compiler: intel
+     envSetup: ["source $MODULESHOME/init/sh",
+                "module load PrgEnv-intel/8.6.0",
+                "module load intel/2025.2",
+                "module load cray-hdf5/1.12.2.11",
+                "module load cray-netcdf/4.9.0.11",
+                "module load libyaml/0.2.5"]
+     mkTemplate: "linux-intel-oneapi.mk"
+     modelRoot: ${HOME}/fremake_2026/c5
+
    - name: ncrc6.intel23
      compiler: intel
      envSetup: ["module use -a /ncrc/home2/fms/local/modulefiles",
@@ -19,21 +31,30 @@ platforms:
                 "module load cray-netcdf",
                 "module load cray-libsci/24.07.0"]
      mkTemplate: "/ncrc/home2/fms/local/opt/fre-commands/bronx-23/site/ncrc6/{{ fre_properties.INTEL }}.mk"
-     modelRoot: ${HOME}/fremake_2025/c6_test
+     modelRoot: ${HOME}/fremake_2026/c6
+
+   - name: ncrc6.intel25
+     compiler: intel
+     envSetup: ["source $MODULESHOME/init/sh",
+                "module load PrgEnv-intel/8.6.0",
+                "module load intel/2025.2",
+                "module load cray-hdf5/1.12.2.11",
+                "module load cray-netcdf/4.9.0.9",
+                "module load libyaml/0.2.5"]
+     mkTemplate: "linux-intel-oneapi.mk"
+     modelRoot: ${HOME}/fremake_2026/c6
 
    - name: ncrc7.intel25
      compiler: intel
      envSetup: ["source $MODULESHOME/init/sh",
-                "source /sw/gaea-c7/init/load_cpe.sh",
-                "source /sw/gaea-c7/lmod-cpe/etc/profile",
-                "module load {{ fre_properties.INTEL }}/2025.2",
-                "module load cray-hdf5/1.14.3.7",
-                "module load cray-netcdf/4.9.2.1",
-                "module unload cray-libsci",
-                "module use -a /ncrc/home2/fms/local/modulefiles",
-                "module load fre/2026.01"]
-     mkTemplate: "/ncrc/home2/fms/local/opt/fre-commands/bronx-23/site/ncrc7/{{ fre_properties.INTEL }}.mk"
-     modelRoot: "/gpfs/f7/{{ fre_properties.GFDL_GROUP }}/scratch/${USER}/{{ fre_properties.FRE_STEM }}"
+                "module load oneapi/2025.2",
+                "module load cray-mpich/9.2.0",
+                "module load hdf5/1.14.6",
+                "module load netcdf-c/4.10.0",
+                "module load netcdf-fortran/4.6.2",
+                "module load libyaml/0.2.5"]
+     mkTemplate: "/ncrc/home2/fms/local/opt/fre-commands/bronx-23/site/ncrc7/intel-oneapi.mk"
+     modelRoot: ${HOME}/fremake_2026/c7
 
    ## CONTAINER PLATFORMS ##
    # Shareable: does not include the intel libary in final image

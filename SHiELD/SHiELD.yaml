@@ -1,5 +1,8 @@
+fre_cli_version:     "2026.02"
+
 # reusable variables
 fre_properties:
+  GFDL_GROUP:        "gfdl_f"
   SHiELD_VERSION:    "shield_nh"
   FRE_STEM:          "SHiELD/{{ fre_properties.SHiELD_VERSION }}"
   fv3_release:       main
@@ -16,11 +19,12 @@ fre_properties:
   containerLIBS:     ["bacio","sp","w3emc","w3nco"]
   baremetalLIBS:     ["-L/gpfs/f5/gfdl_f/world-shared/Lauren.Chilutti/nceplibs/intel -lbacio  -lsp_d  -lw3emc_d  -lw3nco_d"]
   INTEL:             "intel-classic"
+  VOLUME:            ""
 
 # compile information
 build:
-  platformYaml: "../../platforms.yaml"
-  compileYaml: "compile.yaml"
+  platformYaml: "../platforms.yaml"
+  compileYaml: "SHiELD-compile/compile.yaml"
 
 experiments:
   shield:
